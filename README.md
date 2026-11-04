@@ -1,11 +1,13 @@
 # spam-detection-ml
 Machine Learning based spam classification project
 
-**Spam Detection Using Machine Learning**
-**Overview**
+**SPAM DETECTION USING MACHINE LEARNING**
+
+**OVERVIEW**
+
 This project focuses on detecting spam messages using supervised machine learning techniques.
 
-**Technologies Used**
+**TECHNOLOGIES USED**
 
 Python
 Pandas
@@ -19,10 +21,12 @@ Feature Engineering
 Model Training
 Model Evaluation
 
-**Results**
+**RESULTS**
+
 The model was trained to classify messages as Spam or Not Spam using supervised learning techniques.
 
-**Future Improvements**
+**FUTUIRE IMPROVEMENTS**
+
 Deploy using Streamlit
 Improve model accuracy
 Support real-time predictions
