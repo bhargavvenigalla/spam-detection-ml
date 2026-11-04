@@ -6,6 +6,7 @@ Machine Learning based spam classification project
 This project focuses on detecting spam messages using supervised machine learning techniques.
 
 **Technologies Used**
+
 Python
 Pandas
 Scikit-Learn
