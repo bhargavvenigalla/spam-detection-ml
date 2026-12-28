@@ -33,15 +33,66 @@ Spam filtering can help prioritize messages, but incorrectly flagging legitimate
 
 After step 4, the repository gains real generated evidence: `assets/confusion_matrix.png`, `assets/class_distribution.png`, `assets/metrics.json` and `assets/classification_report.txt`. You may commit these after checking them. The trained `model.joblib` is intentionally ignored by Git.
 
-## Model evaluation
-**Not yet executed against the full UCI dataset in this delivered package.** The runtime will compute held-out accuracy, precision, recall, F1 and confusion matrix from actual predictions. Do not report invented or historical scores.
+## Model Evaluation
 
-## Limitations
-- Baseline classifier, not production spam moderation.
-- The UCI corpus is historical and may not reflect contemporary messages.
-- Results depend on dataset composition and train/test split.
-- Never load untrusted serialized model files.
+The reconstructed spam-detection model was trained and evaluated using the UCI SMS Spam Collection dataset.
 
+### Dataset Preparation
+
+- Messages after cleaning: 5,169
+- Training samples: 4,135
+- Testing samples: 1,034
+- Training/testing split: 80/20
+- Classification algorithm: Multinomial Naive Bayes
+- Feature extraction: TF-IDF
+
+### Verified Performance Results
+
+| Evaluation Metric | Result |
+|---|---|
+| Accuracy | 94.10% |
+| Spam Precision | 100.00% |
+| Spam Recall | 53.44% |
+| Spam F1 Score | 69.65% |
+
+### Confusion Matrix
+
+*A potentially unsafe link has been removed*
+
+The model correctly classified 903 legitimate messages and identified 70 spam messages.
+
+However, 61 spam messages were incorrectly classified as legitimate. No legitimate messages were incorrectly classified as spam in the held-out test set.
+
+### Dataset Distribution
+
+*A potentially unsafe link has been removed*
+
+### Technical Assessment
+
+The model achieved 94.10% overall accuracy with perfect spam precision on the test dataset.
+
+However, spam recall was 53.44%, indicating that approximately 46.56% of actual spam messages were missed.
+
+This highlights the importance of evaluating classification models using precision, recall and F1 score rather than accuracy alone.
+
+### Recommended Improvements
+
+- Evaluate alternative classification algorithms.
+- Optimize model hyperparameters.
+- Improve spam recall while monitoring false positives.
+- Investigate class imbalance.
+- Perform cross-validation to assess model stability.
+
+### Reproducibility
+
+The complete evaluation results are available in:
+
+- `assets/metrics.json`
+- `assets/classification_report.txt`
+- `assets/confusion_matrix.png`
+- `assets/class_distribution.png`
+
+These results were generated using the reconstructed implementation and do not represent the historical performance of the original project.
 ## Original project
 My earlier project appears on [Linktree](https://linktr.ee/BhargavVenigalla) as **“Supervised ML Model: From Scratch to Deployment! - SPAM DEDUCTION.”** This repo documents a new reconstruction rather than recovered original files.
 
