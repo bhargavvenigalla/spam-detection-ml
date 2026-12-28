@@ -1,0 +1,10 @@
+{
+  "dataset_rows_after_cleaning": 5169,
+  "train_rows": 4135,
+  "test_rows": 1034,
+  "random_state": 42,
+  "accuracy": 0.9410058027079303,
+  "spam_precision": 1.0,
+  "spam_recall": 0.5343511450381679,
+  "spam_f1": 0.6965174129353234
+}
